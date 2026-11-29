@@ -2,3 +2,4 @@ node_modules/
 coverage/
 playwright-report/
 test-results/
+.scannerwork/hs_err_pid*.log
